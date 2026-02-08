@@ -1,0 +1,31 @@
+# FinUp Dependencies
+# This file is for Railway deployment - installs the package with all dependencies
+
+# Core dependencies
+typer>=0.9.0
+rich>=13.0.0
+pydantic[email]>=2.0.0
+openai>=1.0.0
+anthropic>=0.18.0
+opik>=0.1.0
+python-dotenv>=1.0.0
+httpx>=0.25.0
+
+# API dependencies
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+alembic>=1.13.0
+
+# Document parsing
+pymupdf>=1.24.0
+pillow>=10.0.0
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.0
